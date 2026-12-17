@@ -26,15 +26,16 @@ O modelo descreve a evolução temporal de cinco compartimentos principais — n
 ---
 
 ## **Professor Orientador**
+<p align="center">
 
-<div align="center">
 <table>
-<td align="center">
-<a href="https://github.com/viniciuswasques">
-<img src="https://avatars.githubusercontent.com/u/63320963?v=4" width="100px;" alt="Photo of Vinícius W." style="border-radius:100%;"/><br>
-<b>Vinícius Francisco Wasques</b>
-</a>
-</td>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/viniciuswasques">
+        <img src="https://avatars.githubusercontent.com/u/63320963?v=4" width="100px" alt="Photo of Vinícius" style="border-radius:100%;"/><br>
+        <b>Vinícius M. de Marque Cutolo</b>
+      </a>
+    </td>
 </table>
 
 Doutorado: Matemática Aplicada (Unicamp). Área de atuação: Equações Diferenciais, Teoria de Conjuntos Fuzzy e Biomatemática.
@@ -44,25 +45,27 @@ Doutorado: Matemática Aplicada (Unicamp). Área de atuação: Equações Difere
 ## **Autoria**
 
 <p align="center">
+
 <table>
-<td align="center">
-<a href="https://github.com/ViniCutolo">
-<img src="https://avatars.githubusercontent.com/u/271505502?v=4" width="100px;" alt="Photo of Vinícius" style="border-radius:100%;"/><br>
-<b>Vinícius M. de Marque Cutolo</b>
-</a>
-</td>
-<td>
-<td align="center">
-<a href=https://github.com/liliarakawa>
-<img src="https://avatars.githubusercontent.com/u/282559419?v=4" width="100px;" alt="Photo of Angelica" style="border-radius:100%;"/><br>
-<b>Angelica Aracava Lopes</b>
-</a>
-</td>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ViniCutolo">
+        <img src="https://avatars.githubusercontent.com/u/271505502?v=4" width="100px" alt="Photo of Vinícius" style="border-radius:100%;"/><br>
+        <b>Vinícius M. de Marque Cutolo</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/liliarakawa">
+        <img src="https://avatars.githubusercontent.com/u/282559419?v=4" width="100px" alt="Photo of Angelica" style="border-radius:100%;"/><br>
+        <b>Angelica Aracava Lopes</b>
+      </a>
+    </td>
+  </tr>
 </table>
- 
+
 Estudantes da 5º turma da Ilum Escola de Ciência, atualmente no 3º semestre da graduação em Bacharelado em Ciência, Tecnologia e Inovação.
 
-<\p>
+</p>
 
 ---
 
