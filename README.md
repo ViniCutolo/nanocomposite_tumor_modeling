@@ -21,12 +21,7 @@ O modelo descreve a evolução temporal de cinco compartimentos principais — n
 
 #### **Estrutura**
 
-```text
-nanocomposite_tumor_modeling/
-├── Math_model_test.ipynb          # Notebook principal com as simulações numéricas (modelos original, limitado, resistivo e doses recorrentes)
-├── introducao_fundamentacao.tex   # Texto em LaTeX do artigo (Introdução, Problemática e Fundamentação Teórica)
-├── referencias.bib                # Base bibliográfica em formato BibTeX (padrão ABNT)
-└── README.md                      # Documentação geral do repositório
+`Math_model_test.ipynb`: Notebook principal com as simulações numéricas (modelos original, limitado, resistivo e doses recorrentes);
 
 ---
 
