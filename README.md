@@ -1,5 +1,5 @@
 <p align="center">
- <img width="1050" height="150" alt="Banner README - nanocomposite_model" src="https://github.com/user-attachments/assets/0f1218c2-68aa-4270-bb54-bede23d16a8f" />
+ <img width="1050" height="150" alt="Banner README - nanocomposite_model" src="https://github.com/user-attachments/assets/f65ce57f-56ae-47dd-9cbb-db0165c7c0e1" />
 </p>
 
 <h3 align="center">Projeto da disciplina de Equações Diferenciais | Ilum Escola de Ciência (CNPEM)</h3>
