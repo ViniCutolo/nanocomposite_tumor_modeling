@@ -31,7 +31,7 @@ O modelo descreve a evolução temporal de cinco compartimentos principais — n
 <table>
 <td align="center">
 <a href="https://github.com/viniciuswasques">
-<img src="https://avatars.githubusercontent.com/u/271505502?v=4" width="100px;" alt="Photo of Vinícius W." style="border-radius:100%;"/><br>
+<img src="https://avatars.githubusercontent.com/u/63320963?v=4" width="100px;" alt="Photo of Vinícius W." style="border-radius:100%;"/><br>
 <b>Vinícius Francisco Wasques</b>
 </a>
 </td>
@@ -43,7 +43,7 @@ Doutorado: Matemática Aplicada (Unicamp). Área de atuação: Equações Difere
 
 ## **Autoria**
 
-<div align="center">
+<p align="center">
 <table>
 <td align="center">
 <a href="https://github.com/ViniCutolo">
@@ -54,7 +54,7 @@ Doutorado: Matemática Aplicada (Unicamp). Área de atuação: Equações Difere
 <td>
 <td align="center">
 <a href=https://github.com/liliarakawa>
-<img src="https://avatars.githubusercontent.com/u/90717547?v=4" width="100px;" alt="Photo of Angelica" style="border-radius:100%;"/><br>
+<img src="https://avatars.githubusercontent.com/u/282559419?v=4" width="100px;" alt="Photo of Angelica" style="border-radius:100%;"/><br>
 <b>Angelica Aracava Lopes</b>
 </a>
 </td>
