@@ -40,6 +40,8 @@ O modelo descreve a evolução temporal de cinco compartimentos principais — n
 
 Doutorado: Matemática Aplicada (Unicamp). Área de atuação: Equações Diferenciais, Teoria de Conjuntos Fuzzy e Biomatemática.
 
+</p>
+
 ---
 
 ## **Autoria**
