@@ -62,6 +62,8 @@ Doutorado: Matemática Aplicada (Unicamp). Área de atuação: Equações Difere
  
 Estudantes da 5º turma da Ilum Escola de Ciência, atualmente no 3º semestre da graduação em Bacharelado em Ciência, Tecnologia e Inovação.
 
+<\p>
+
 ---
 
 ## **Referências**
